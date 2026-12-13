@@ -27,14 +27,7 @@ I enjoy learning new technologies, developing real-world applications, and conti
 - Integrated React.js frontend with backend services.
 - Used MySQL for database management.
 - Tested APIs using Postman.
-
-**2. AI-Powered Smart Recruitment & Talent Management System**
-- Developing a recruitment management application using Spring Boot and MySQL.
-- Implementing candidate and job management functionalities.
-- Working on REST API integration and application development.
-- Exploring AI-powered recruitment features.
-
-**3. ATM Console-Based Application**
+**2. ATM Console-Based Application**
 - Developed a Java console application using OOP principles.
 - Implemented deposit, withdrawal, balance enquiry, and PIN management.
 - Applied encapsulation, abstraction, interfaces, and polymorphism.
